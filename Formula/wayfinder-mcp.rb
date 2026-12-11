@@ -1,7 +1,7 @@
 class WayfinderMcp < Formula
   desc "MCP server exposing Archives of Nethys PF2e / SF2e data to LLM tools"
   homepage "https://github.com/jhheider/wayfinder"
-  version "0.2.1"
+  version "0.3.0"
   license "MIT"
 
   livecheck do
@@ -11,23 +11,23 @@ class WayfinderMcp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jhheider/wayfinder/releases/download/v0.2.1/wayfinder-mcp-macos-aarch64.tar.gz"
-      sha256 "71a82301894ab470a5b2528e2d79bdc1e9a79bff86ffd9a8498748c753e8aa66"
+      url "https://github.com/jhheider/wayfinder/releases/download/v0.3.0/wayfinder-mcp-macos-aarch64.tar.gz"
+      sha256 "5ac2017984ea34f190346f8cfa67f3cbcbc00bfe458c17b401d31bb4c86c6e55"
     end
     on_intel do
-      url "https://github.com/jhheider/wayfinder/releases/download/v0.2.1/wayfinder-mcp-macos-x86_64.tar.gz"
-      sha256 "1f218cdfbe639bb74d71df83c7718f8e50a4fc0063a4e3a354e66356741d5b29"
+      url "https://github.com/jhheider/wayfinder/releases/download/v0.3.0/wayfinder-mcp-macos-x86_64.tar.gz"
+      sha256 "8f88cab921cd101aefca49d36e364c9a113b7419b89b7ec870889e66ff19b452"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jhheider/wayfinder/releases/download/v0.2.1/wayfinder-mcp-linux-aarch64.tar.gz"
-      sha256 "f1eec9a7ce3d0f3a7c5f61c257f9f3470879299a143c717e071565098ca04ca6"
+      url "https://github.com/jhheider/wayfinder/releases/download/v0.3.0/wayfinder-mcp-linux-aarch64.tar.gz"
+      sha256 "1a69f7190adab60dacefe68cb41e6341e61b0aae47b79338987acd76ecfc31ec"
     end
     on_intel do
-      url "https://github.com/jhheider/wayfinder/releases/download/v0.2.1/wayfinder-mcp-linux-x86_64.tar.gz"
-      sha256 "98ae9efcb366870cbb64a3385ac790fef5950c4a9910953717353fe3630412b4"
+      url "https://github.com/jhheider/wayfinder/releases/download/v0.3.0/wayfinder-mcp-linux-x86_64.tar.gz"
+      sha256 "434c474a0fa0d9c87185b5c32c04c325d0d09bf8ef29781bf254d43cb5dd27ea"
     end
   end
 
