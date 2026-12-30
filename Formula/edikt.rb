@@ -1,7 +1,7 @@
 class Edikt < Formula
   desc "Lossless, format-preserving editor for JSONC, TOML, YAML, KDL, INI, and .env"
   homepage "https://github.com/jhheider/edikt"
-  version "0.10.0"
+  version "0.10.1"
   license any_of: ["MIT", "Apache-2.0"]
 
   livecheck do
@@ -11,23 +11,23 @@ class Edikt < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jhheider/edikt/releases/download/v0.10.0/edikt-macos-aarch64.tar.gz"
-      sha256 "0a760e472a54f35209894e453e1394201085f1d812b72bc55fb96066339942b4"
+      url "https://github.com/jhheider/edikt/releases/download/v0.10.1/edikt-macos-aarch64.tar.gz"
+      sha256 "70b1751cd23a47afab914f629c510a50c0c321c86377dc4fd3fe8ec2263a3890"
     end
     on_intel do
-      url "https://github.com/jhheider/edikt/releases/download/v0.10.0/edikt-macos-x86_64.tar.gz"
-      sha256 "6bf099609497a971eefd785f1d30567cfb548af5f4efe9f7ed6565eff3718145"
+      url "https://github.com/jhheider/edikt/releases/download/v0.10.1/edikt-macos-x86_64.tar.gz"
+      sha256 "5215121d06d029112f8c4b6a446a9c6f62713040c4a5c2c11430e36f1b8621c2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jhheider/edikt/releases/download/v0.10.0/edikt-linux-aarch64.tar.gz"
-      sha256 "bebbf4d1191c363ac858cf5f8ab644ce27e0f64cf91f5c87788ea101a6e1185a"
+      url "https://github.com/jhheider/edikt/releases/download/v0.10.1/edikt-linux-aarch64.tar.gz"
+      sha256 "df1ae7ef8c17d8852709686d53bd75f3a0ea9cad1c31f5e53f721188e5e39bcb"
     end
     on_intel do
-      url "https://github.com/jhheider/edikt/releases/download/v0.10.0/edikt-linux-x86_64.tar.gz"
-      sha256 "703fe11f2afc267340d091a9b085759fcbd94147f5f0a2416c164f662eff2d6b"
+      url "https://github.com/jhheider/edikt/releases/download/v0.10.1/edikt-linux-x86_64.tar.gz"
+      sha256 "69808164b0f666bba9e696c7cac93c495f82af33329eb46436a3a8e650238844"
     end
   end
 
